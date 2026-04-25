@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arleen Chong | Data Science & Systems Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #FAFAFA;
+            color: #111111;
+        }
+        .project-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 40px -10px rgba(0,0,0,0.12);
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-black selection:text-white">
+
+<!-- NAV -->
+<nav class="max-w-5xl mx-auto px-6 py-10 flex justify-between items-center">
+    <div class="text-xl font-bold">Arleen.</div>
+    <div class="space-x-6 text-sm font-medium">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Work</a>
+        <a href="#skills">Capabilities</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header class="max-w-5xl mx-auto px-6 py-24">
+    <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+        I build data systems <br> that turn raw data into decisions.
+    </h1>
+
+    <p class="text-lg text-gray-600 max-w-2xl mb-10">
+        Computer Science student focused on data engineering, machine learning, and applied AI systems.
+        Experienced in building end-to-end pipelines — from messy real-world data to deployed tools used by people.
+    </p>
+
+    <div class="flex gap-4">
+        <a href="mailto:arleenchong@gmail.com" class="bg-black text-white px-6 py-3 text-sm font-bold uppercase tracking-widest hover:bg-gray-800">
+            Contact
+        </a>
+        <a href="#" class="border px-6 py-3 text-sm font-bold uppercase tracking-widest hover:bg-black hover:text-white transition">
+            View Resume
+        </a>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="max-w-5xl mx-auto px-6 py-16 border-t">
+    <h2 class="text-sm font-bold uppercase tracking-widest text-gray-400 mb-6">About</h2>
+
+    <p class="text-gray-700 max-w-3xl leading-relaxed">
+        I specialize in building practical data systems — not just models. My work sits at the intersection of 
+        data engineering, machine learning, and product thinking.
+        <br><br>
+        During my internship at SLB Innovation Factori, I worked on real industrial datasets, developing machine learning 
+        workflows, automating document data extraction using OCR and LLMs, and deploying tools that improved how users interact with data.
+        <br><br>
+        I’m particularly interested in scalable data pipelines, applied AI, and systems that bridge technical capability with real-world usability.
+    </p>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="max-w-5xl mx-auto px-6 py-16 border-t">
+    <h2 class="text-sm font-bold uppercase tracking-widest text-gray-400 mb-8">Experience</h2>
+
+    <div>
+        <h3 class="text-2xl font-bold">Data Science Intern — SLB Innovation Factori</h3>
+        <p class="text-gray-500 mb-4">7 Months</p>
+
+        <ul class="text-gray-700 space-y-3 max-w-3xl text-sm leading-relaxed">
+            <li>• Built end-to-end machine learning workflows in Dataiku for lithofacies classification using well log data across multiple wells</li>
+            <li>• Implemented Leave-One-Well-Out cross-validation to improve model generalization on unseen geological data</li>
+            <li>• Developed custom plugins integrating OCR and LLMs to extract structured tables from scientific PDFs</li>
+            <li>• Designed and deployed a Dash web application for visualization and feedback collection, improving user interaction with extracted data</li>
+            <li>• Worked with real-world industrial datasets, focusing on data quality, preprocessing, and pipeline robustness</li>
+        </ul>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="max-w-5xl mx-auto px-6 py-16 border-t">
+    <h2 class="text-sm font-bold uppercase tracking-widest text-gray-400 mb-12">Selected Work</h2>
+
+    <div class="grid md:grid-cols-2 gap-10">
+
+        <!-- Project 1 -->
+        <div class="project-card bg-white p-8 border transition">
+            <div class="text-xs font-bold text-blue-600 mb-3">AI / Computer Vision</div>
+            <h3 class="text-2xl font-bold mb-3">RedOnTrack</h3>
+            <p class="text-gray-600 text-sm mb-6">
+                Built an AI-powered monitoring system to detect unauthorized personnel in railway restricted zones using computer vision.
+                Focused on real-time detection and safety-critical deployment scenarios.
+            </p>
+            <a href="#" class="text-sm font-bold border-b border-black">View Project →</a>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card bg-white p-8 border transition">
+            <div class="text-xs font-bold text-blue-600 mb-3">Simulation / Analytics</div>
+            <h3 class="text-2xl font-bold mb-3">MRT Flow Optimization</h3>
+            <p class="text-gray-600 text-sm mb-6">
+                Modeled passenger movement using Discrete-Event Simulation to identify congestion points at KL Sentral.
+                Generated actionable insights to improve station throughput and reduce peak-hour delays.
+            </p>
+            <a href="#" class="text-sm font-bold border-b border-black">Case Study →</a>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card bg-white p-8 border transition">
+            <div class="text-xs font-bold text-blue-600 mb-3">Machine Learning</div>
+            <h3 class="text-2xl font-bold mb-3">Lithofacies Classification</h3>
+            <p class="text-gray-600 text-sm mb-6">
+                Developed a machine learning pipeline to classify subsurface lithofacies using well log data.
+                Designed validation strategy to ensure model robustness across unseen wells.
+            </p>
+            <a href="#" class="text-sm font-bold border-b border-black">View Workflow →</a>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card bg-white p-8 border transition">
+            <div class="text-xs font-bold text-blue-600 mb-3">Tech + Business</div>
+            <h3 class="text-2xl font-bold mb-3">Kuih Kampus</h3>
+            <p class="text-gray-600 text-sm mb-6">
+                Led technical strategy for a startup concept, integrating digital systems into a modern F&B business model.
+                Combined product thinking with execution planning.
+            </p>
+            <a href="#" class="text-sm font-bold border-b border-black">View Deck →</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="max-w-5xl mx-auto px-6 py-16 border-t">
+    <h2 class="text-sm font-bold uppercase tracking-widest text-gray-400 mb-10">Capabilities</h2>
+
+    <div class="grid md:grid-cols-3 gap-8 text-sm">
+
+        <div>
+            <h3 class="font-bold mb-2">Data Science</h3>
+            <p class="text-gray-600">Machine Learning, Feature Engineering, Model Evaluation, Cross Validation</p>
+        </div>
+
+        <div>
+            <h3 class="font-bold mb-2">Data Engineering</h3>
+            <p class="text-gray-600">Dataiku, Data Pipelines, OCR Processing, LLM Integration</p>
+        </div>
+
+        <div>
+            <h3 class="font-bold mb-2">Systems & Product</h3>
+            <p class="text-gray-600">Dash Apps, UI Systems, Feedback Loops, End-to-End Development</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CURRENT -->
+<section class="max-w-5xl mx-auto px-6 py-16 border-t">
+    <h2 class="text-sm font-bold uppercase tracking-widest text-gray-400 mb-6">Currently Building</h2>
+
+    <p class="text-gray-700 max-w-2xl">
+        Developing a digital product (Side Hustle Starter Kit) combining Canva and Notion templates for beginner entrepreneurs.
+        Exploring scalable digital distribution and productized systems.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer class="max-w-5xl mx-auto px-6 py-12 border-t flex justify-between text-sm text-gray-500">
+    <p>© 2026 Arleen Chong</p>
+    <div class="space-x-4">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+    </div>
+</footer>
+
+</body>
+</html>
